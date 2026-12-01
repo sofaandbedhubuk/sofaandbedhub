@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sofaandbedhub.co.uk/sitemap.xml
