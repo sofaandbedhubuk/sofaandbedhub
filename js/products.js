@@ -763,5 +763,122 @@ window.PRODUCTS = [
   ],
   "sizeText": "The Lilly corner sofa measures <b>240 cm × 240 cm</b> on both sides, a generous size for a family living room. The price includes the matching table.",
   "photoNote": ""
+ },
+ {
+  "id": "chesterfield-coffee-table",
+  "file": "chesterfield-coffee-table.html",
+  "name": "Chesterfield Coffee Table",
+  "title": "Chesterfield Coffee Table",
+  "kind": "Upholstered Coffee Table",
+  "price": 199,
+  "size": "24 × 24 in or 22 × 30 in",
+  "ttlSize": "24x24 or 22x30 inch",
+  "altTrim": false,
+  "unit": "coffee table",
+  "waName": "Chesterfield coffee table",
+  "cardMeta": "Square or rectangular · 7 colours",
+  "coloursText": "7 colours",
+  "lead": "A deep-buttoned Chesterfield coffee table upholstered in soft velvet, with a glass top. Choose the square (24 × 24 in) or the rectangular (22 × 30 in), each shown in the colours below.",
+  "meta": "Chesterfield coffee table, 24 × 24 in or 22 × 30 in, £199. Deep button velvet coffee table with a glass top in 7 colours. Order on WhatsApp.",
+  "coloursLead": "Each colour is shown in the shape we have it in: square (24 × 24 in) or rectangular (22 × 30 in). Tap a table to see it up close, or message us if you’d like a different colour or shape.",
+  "detailsLead": "A tufted velvet coffee table that works as the centrepiece of your living room.",
+  "colours": [
+   {
+    "id": "black",
+    "label": "Black",
+    "name": "Black",
+    "trim": "Square, 24 × 24 in",
+    "swatch": "#151517",
+    "images": [
+     "images/chesterfield-coffee-table-black-1.webp",
+     "images/chesterfield-coffee-table-black-2.webp"
+    ]
+   },
+   {
+    "id": "grey",
+    "label": "Grey",
+    "name": "Grey",
+    "trim": "Square, 24 × 24 in",
+    "swatch": "#6A6460",
+    "images": [
+     "images/chesterfield-coffee-table-grey.webp"
+    ]
+   },
+   {
+    "id": "light-grey",
+    "label": "Light Grey",
+    "name": "Light Grey",
+    "trim": "Square, 24 × 24 in",
+    "swatch": "#A3A29E",
+    "images": [
+     "images/chesterfield-coffee-table-light-grey.webp"
+    ]
+   },
+   {
+    "id": "beige",
+    "label": "Beige",
+    "name": "Beige",
+    "trim": "Square, 24 × 24 in",
+    "swatch": "#CBBFB1",
+    "images": [
+     "images/chesterfield-coffee-table-beige.webp"
+    ]
+   },
+   {
+    "id": "dark-grey",
+    "label": "Dark Grey",
+    "name": "Dark Grey",
+    "trim": "Rectangular, 22 × 30 in",
+    "swatch": "#55565A",
+    "images": [
+     "images/chesterfield-coffee-table-dark-grey.webp"
+    ]
+   },
+   {
+    "id": "navy",
+    "label": "Navy",
+    "name": "Navy",
+    "trim": "Rectangular, 22 × 30 in",
+    "swatch": "#1F3160",
+    "images": [
+     "images/chesterfield-coffee-table-navy.webp"
+    ]
+   },
+   {
+    "id": "mocha",
+    "label": "Mocha",
+    "name": "Mocha",
+    "trim": "Rectangular, 22 × 30 in",
+    "swatch": "#6B5444",
+    "images": [
+     "images/chesterfield-coffee-table-mocha.webp"
+    ]
+   }
+  ],
+  "features": [
+   [
+    "◆",
+    "Deep button tufting",
+    "Classic Chesterfield buttoning around all four sides, with crystal buttons on selected colours."
+   ],
+   [
+    "▣",
+    "Glass top",
+    "A smooth glass top, so you can set down drinks and decor."
+   ],
+   [
+    "≋",
+    "Soft velvet",
+    "A plush velvet finish that matches your sofa."
+   ],
+   [
+    "▭",
+    "Two sizes",
+    "Square at 24 × 24 in, or rectangular at 22 × 30 in."
+   ]
+  ],
+  "sizeText": "The square table measures <b>24 × 24 in</b> (about 61 × 61 cm) and the rectangular table measures <b>22 × 30 in</b> (about 56 × 76 cm).",
+  "sizeSvg": "<svg viewBox=\"0 0 380 300\" role=\"img\" aria-label=\"Square coffee table 24 by 24 inches and rectangular coffee table 22 by 30 inches\">\n        <rect x=\"30\" y=\"70\" width=\"140\" height=\"140\" rx=\"14\" fill=\"#EBE7E4\" stroke=\"#B08D45\" stroke-width=\"3\"/>\n        <rect x=\"190\" y=\"87\" width=\"170\" height=\"125\" rx=\"14\" fill=\"#EBE7E4\" stroke=\"#B08D45\" stroke-width=\"3\"/>\n        <g font-family=\"system-ui,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#1E1E22\">\n          <text x=\"100\" y=\"146\">24 × 24 in</text>\n          <text x=\"275\" y=\"154\">22 × 30 in</text>\n          <text x=\"100\" y=\"240\" font-size=\"13\" fill=\"#6B6B72\">Square</text>\n          <text x=\"275\" y=\"240\" font-size=\"13\" fill=\"#6B6B72\">Rectangular</text>\n        </g>\n      </svg>",
+  "photoNote": ""
  }
 ];

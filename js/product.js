@@ -13,7 +13,7 @@
   function show(){
     var imgs = current.images, m = $("#main");
     m.src = imgs[imgIndex];
-    m.alt = P.title + " in " + current.name.toLowerCase() + " with " + current.trim.toLowerCase();
+    m.alt = P.title + " in " + current.name.toLowerCase() + (P.altTrim === false ? "" : " with " + current.trim.toLowerCase());
     $("#colourName").textContent = current.name + " · " + current.trim;
     $("#note").textContent = current.note || "";
     document.querySelectorAll("#chips .chip").forEach(function(c){ c.setAttribute("aria-pressed", c.dataset.id === current.id); });
