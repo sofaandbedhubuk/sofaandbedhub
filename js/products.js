@@ -519,5 +519,89 @@ window.PRODUCTS = [
   ],
   "sizeText": "The Verona corner sofa measures <b>240 cm × 240 cm</b> on both sides, a generous size for a family living room.",
   "photoNote": ""
+ },
+ {
+  "id": "lilly-corner-sofa",
+  "file": "lilly-corner-sofa.html",
+  "name": "Lilly Corner Sofa",
+  "title": "Lilly Corner Sofa",
+  "kind": "Velvet Corner Sofa",
+  "price": 649,
+  "size": "240 × 240 cm",
+  "dim": "240",
+  "unit": "corner sofa",
+  "waName": "Lilly corner sofa (240 x 240 cm)",
+  "cardMeta": "240 × 240 cm · 4 colours",
+  "coloursText": "4 colours",
+  "lead": "A modern velvet corner sofa with channel-tufted arms and base, finished with round bolster cushions and soft scatter cushions.",
+  "meta": "Lilly corner sofa, 240 × 240 cm, £649. Channel-tufted velvet corner sofa in 4 colours. Order on WhatsApp.",
+  "coloursLead": "The Lilly is available in the colours shown. Tap a sofa to see it up close, or message us if you’d like a different colour.",
+  "detailsLead": "A contemporary corner sofa with a soft, rich velvet finish.",
+  "colours": [
+   {
+    "id": "light-grey",
+    "label": "Light Grey",
+    "name": "Light Grey",
+    "trim": "Velvet",
+    "swatch": "#B4B6B6",
+    "images": [
+     "images/lilly-corner-sofa-light-grey.webp"
+    ]
+   },
+   {
+    "id": "mocha",
+    "label": "Mocha",
+    "name": "Mocha",
+    "trim": "Velvet",
+    "swatch": "#9C8D80",
+    "images": [
+     "images/lilly-corner-sofa-mocha.webp"
+    ]
+   },
+   {
+    "id": "dark-grey",
+    "label": "Dark Grey",
+    "name": "Dark Grey",
+    "trim": "Velvet",
+    "swatch": "#4D5A60",
+    "images": [
+     "images/lilly-corner-sofa-dark-grey.webp"
+    ]
+   },
+   {
+    "id": "black",
+    "label": "Black",
+    "name": "Black",
+    "trim": "Velvet",
+    "swatch": "#151517",
+    "images": [
+     "images/lilly-corner-sofa-black.webp"
+    ]
+   }
+  ],
+  "features": [
+   [
+    "≡",
+    "Channel-tufted design",
+    "Vertical ribbed channels on the arms and base give the Lilly its modern, sculpted look."
+   ],
+   [
+    "◉",
+    "Bolster and scatter cushions",
+    "Round bolster cushions and soft scatter cushions, as pictured."
+   ],
+   [
+    "≋",
+    "Soft velvet",
+    "A plush velvet finish with a rich sheen."
+   ],
+   [
+    "⌐",
+    "Corner design",
+    "A generous corner shape that makes the most of the corner of your room."
+   ]
+  ],
+  "sizeText": "The Lilly corner sofa measures <b>240 cm × 240 cm</b> on both sides, a generous size for a family living room.",
+  "photoNote": ""
  }
 ];
