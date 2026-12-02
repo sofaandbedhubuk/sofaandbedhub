@@ -765,6 +765,135 @@ window.PRODUCTS = [
   "photoNote": ""
  },
  {
+  "id": "rio-swan-corner-sofa",
+  "file": "rio-swan-corner-sofa.html",
+  "name": "Rio Swan Corner Sofa",
+  "title": "Rio Swan Corner Sofa",
+  "kind": "Chesterfield Corner Sofa",
+  "price": 649,
+  "size": "240 × 240 cm",
+  "dim": "240",
+  "unit": "corner sofa",
+  "waName": "Rio Swan corner sofa (240 x 240 cm)",
+  "cardMeta": "240 × 240 cm · 3 colours",
+  "coloursText": "3 colours",
+  "lead": "A classic Chesterfield corner sofa with deep button tufting on the rolled arms and base, finished with bolster and scatter cushions.",
+  "meta": "Rio Swan Chesterfield corner sofa, 240 × 240 cm, £649. Deep button tufting and rolled arms in 3 colours. Order on WhatsApp.",
+  "coloursLead": "The Rio Swan is available in the colours shown. Tap a sofa to see it up close, or message us if you’d like a different colour.",
+  "detailsLead": "A traditional Chesterfield corner sofa with a soft, rich finish.",
+  "colours": [
+   {
+    "id": "dark-grey",
+    "label": "Dark Grey",
+    "name": "Dark Grey",
+    "trim": "Velvet",
+    "swatch": "#5A5C5F",
+    "images": [
+     "images/rio-swan-corner-sofa-dark-grey.webp"
+    ],
+    "note": "Photo shows sage-green scatter cushions."
+   },
+   {
+    "id": "mocha",
+    "label": "Mocha",
+    "name": "Mocha",
+    "trim": "Suede-look",
+    "swatch": "#A8958A",
+    "images": [
+     "images/rio-swan-corner-sofa-mocha.webp"
+    ]
+   },
+   {
+    "id": "stone",
+    "label": "Stone",
+    "name": "Stone",
+    "trim": "Velvet",
+    "swatch": "#C9C5BF",
+    "images": [
+     "images/rio-swan-corner-sofa-stone.webp"
+    ]
+   }
+  ],
+  "features": [
+   [
+    "◆",
+    "Deep button tufting",
+    "Classic Chesterfield buttoning on the rolled arms and around the base."
+   ],
+   [
+    "⌒",
+    "Rolled arms",
+    "Generous rolled arms give the Rio Swan its timeless Chesterfield shape."
+   ],
+   [
+    "◉",
+    "Bolster and scatter cushions",
+    "Round bolster cushions and soft scatter cushions, as pictured."
+   ],
+   [
+    "⌐",
+    "Corner design",
+    "A generous corner shape that makes the most of the corner of your room."
+   ]
+  ],
+  "sizeText": "The Rio Swan corner sofa measures <b>240 cm × 240 cm</b> on both sides, a generous size for a family living room.",
+  "photoNote": ""
+ },
+ {
+  "id": "rio-swan-corner-sofa-with-table",
+  "file": "rio-swan-corner-sofa-with-table.html",
+  "name": "Rio Swan Corner Sofa with Table",
+  "title": "Rio Swan Corner Sofa with Table",
+  "kind": "Chesterfield Corner Sofa + Table",
+  "price": 749,
+  "size": "240 × 240 cm",
+  "dim": "240",
+  "unit": "corner sofa with table",
+  "waName": "Rio Swan corner sofa with table (240 x 240 cm)",
+  "cardMeta": "240 × 240 cm · Table included",
+  "coloursText": "Mink pictured",
+  "lead": "The Rio Swan Chesterfield corner sofa with its matching tufted glass-top table. Deep button tufting, rolled arms, and bolster and scatter cushions.",
+  "meta": "Rio Swan Chesterfield corner sofa with matching table, 240 × 240 cm, £749. Deep button tufting and rolled arms. Order on WhatsApp.",
+  "coloursLead": "The Rio Swan corner sofa with table is shown in mink. Want it in another colour? Message us and we’ll confirm.",
+  "detailsLead": "A traditional Chesterfield corner sofa with a matching tufted table.",
+  "colours": [
+   {
+    "id": "mink",
+    "label": "Mink",
+    "name": "Mink",
+    "trim": "Velvet",
+    "swatch": "#A69B92",
+    "images": [
+     "images/rio-swan-corner-sofa-table-mink.webp"
+    ]
+   }
+  ],
+  "features": [
+   [
+    "◆",
+    "Deep button tufting",
+    "Classic Chesterfield buttoning on the rolled arms and around the base."
+   ],
+   [
+    "▣",
+    "Matching table",
+    "A tufted glass-top table in the same fabric, included in the price, as pictured."
+   ],
+   [
+    "◉",
+    "Bolster and scatter cushions",
+    "Round bolster cushions and soft scatter cushions, as pictured."
+   ],
+   [
+    "⌐",
+    "Corner design",
+    "A generous corner shape that makes the most of the corner of your room."
+   ]
+  ],
+  "sizeText": "The Rio Swan corner sofa measures <b>240 cm × 240 cm</b> on both sides, a generous size for a family living room. The price includes the matching table.",
+  "photoNote": ""
+ },
+ {
   "id": "u-shape-sofa",
   "file": "u-shape-sofa.html",
   "name": "U Shape Sofa",
