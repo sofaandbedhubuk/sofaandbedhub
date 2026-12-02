@@ -894,6 +894,224 @@ window.PRODUCTS = [
   "photoNote": ""
  },
  {
+  "id": "rio-swan-3-2-seater-sofa-set",
+  "file": "rio-swan-3-2-seater-sofa-set.html",
+  "name": "Rio Swan 3 + 2 Seater Sofa Set",
+  "title": "Rio Swan 3 + 2 Seater Sofa Set",
+  "kind": "Chesterfield Sofa Set",
+  "price": 649,
+  "size": "3 seater 200 cm · 2 seater 165 cm",
+  "ttlSize": "3 seater 200cm, 2 seater 165cm",
+  "altTrim": false,
+  "unit": "3 + 2 seater sofa set",
+  "waName": "Rio Swan 3 + 2 Seater Sofa Set",
+  "cardMeta": "3 seater + 2 seater · 6 colours",
+  "coloursText": "6 colours",
+  "lead": "The Rio Swan Chesterfield sofa as a 3 + 2 seater set: a 3 seater and a 2 seater in the same style and colour, with deep button tufting, rolled arms and bolster and scatter cushions.",
+  "meta": "Rio Swan Chesterfield 3 + 2 seater sofa set, 3 seater 200 cm and 2 seater 165 cm, £649. Deep button tufting and rolled arms in 6 colours. Order on WhatsApp.",
+  "coloursLead": "The Rio Swan set is available in the colours shown. Tap a set to see it up close, or message us if you’d like a different colour.",
+  "detailsLead": "A traditional Chesterfield sofa set with a soft, rich finish.",
+  "colours": [
+   {
+    "id": "stone",
+    "label": "Stone",
+    "name": "Stone",
+    "trim": "Velvet",
+    "swatch": "#C9C5BF",
+    "images": [
+     "images/rio-swan-set-stone.webp"
+    ]
+   },
+   {
+    "id": "cream",
+    "label": "Cream",
+    "name": "Cream",
+    "trim": "Soft fabric",
+    "swatch": "#E5DFD4",
+    "images": [
+     "images/rio-swan-set-cream.webp"
+    ]
+   },
+   {
+    "id": "beige",
+    "label": "Beige",
+    "name": "Beige",
+    "trim": "Woven fabric",
+    "swatch": "#D9CFC0",
+    "images": [
+     "images/rio-swan-set-beige.webp"
+    ]
+   },
+   {
+    "id": "mink",
+    "label": "Mink",
+    "name": "Mink",
+    "trim": "Velvet",
+    "swatch": "#A69B92",
+    "images": [
+     "images/rio-swan-set-mink.webp"
+    ]
+   },
+   {
+    "id": "dark-grey",
+    "label": "Dark Grey",
+    "name": "Dark Grey",
+    "trim": "Velvet",
+    "swatch": "#55565A",
+    "images": [
+     "images/rio-swan-set-dark-grey-1.webp",
+     "images/rio-swan-set-dark-grey-2.webp"
+    ],
+    "note": "Photos show round pleated cushions and tied bolsters."
+   },
+   {
+    "id": "dark-green",
+    "label": "Dark Green",
+    "name": "Dark Green",
+    "trim": "Leather-look",
+    "swatch": "#2E3A33",
+    "images": [
+     "images/rio-swan-set-dark-green.webp"
+    ],
+    "note": "In this photo the second piece is a wide single-seat chair."
+   }
+  ],
+  "features": [
+   [
+    "◆",
+    "Deep button tufting",
+    "Classic Chesterfield buttoning on the rolled arms and around the base."
+   ],
+   [
+    "⌒",
+    "Rolled arms",
+    "Generous rolled arms give the Rio Swan its timeless Chesterfield shape."
+   ],
+   [
+    "◉",
+    "Bolster and scatter cushions",
+    "Bolster and scatter cushions, as pictured."
+   ],
+   [
+    "▭",
+    "3 + 2 seater set",
+    "A 3 seater and a 2 seater sofa in the same style and colour."
+   ]
+  ],
+  "sizeText": "The Rio Swan <b>3 seater</b> measures <b>200 cm</b> wide and the <b>2 seater</b> measures <b>165 cm</b> wide.",
+  "sizeSvg": "<svg viewBox=\"0 0 380 190\" role=\"img\" aria-label=\"3 seater sofa 200 centimetres and 2 seater sofa 165 centimetres wide\">\n        <rect x=\"20\" y=\"70\" width=\"170\" height=\"70\" rx=\"14\" fill=\"#EBE7E4\" stroke=\"#B08D45\" stroke-width=\"3\"/>\n        <rect x=\"210\" y=\"70\" width=\"140\" height=\"70\" rx=\"14\" fill=\"#EBE7E4\" stroke=\"#B08D45\" stroke-width=\"3\"/>\n        <g stroke=\"#1E1E22\" stroke-width=\"1.5\" fill=\"#1E1E22\" font-family=\"system-ui,sans-serif\" font-size=\"14\" text-anchor=\"middle\">\n          <line x1=\"20\" y1=\"48\" x2=\"190\" y2=\"48\"/><line x1=\"20\" y1=\"42\" x2=\"20\" y2=\"54\"/><line x1=\"190\" y1=\"42\" x2=\"190\" y2=\"54\"/>\n          <text x=\"105\" y=\"38\" stroke=\"none\">200 cm</text>\n          <line x1=\"210\" y1=\"48\" x2=\"350\" y2=\"48\"/><line x1=\"210\" y1=\"42\" x2=\"210\" y2=\"54\"/><line x1=\"350\" y1=\"42\" x2=\"350\" y2=\"54\"/>\n          <text x=\"280\" y=\"38\" stroke=\"none\">165 cm</text>\n          <text x=\"105\" y=\"112\" stroke=\"none\" font-size=\"13\" fill=\"#6B6B72\">3 seater</text>\n          <text x=\"280\" y=\"112\" stroke=\"none\" font-size=\"13\" fill=\"#6B6B72\">2 seater</text>\n        </g>\n      </svg>",
+  "photoNote": ""
+ },
+ {
+  "id": "rio-swan-3-2-seater-sofa-set-with-table",
+  "file": "rio-swan-3-2-seater-sofa-set-with-table.html",
+  "name": "Rio Swan 3 + 2 Seater Sofa Set with Table",
+  "title": "Rio Swan 3 + 2 Seater Sofa Set with Table",
+  "kind": "Chesterfield Sofa Set",
+  "price": 749,
+  "size": "3 seater 200 cm · 2 seater 165 cm",
+  "ttlSize": "3 seater 200cm, 2 seater 165cm",
+  "altTrim": false,
+  "unit": "3 + 2 seater sofa set",
+  "waName": "Rio Swan 3 + 2 Seater Sofa Set with Table",
+  "cardMeta": "3 + 2 seater set · Table included",
+  "coloursText": "6 colours",
+  "lead": "The Rio Swan Chesterfield 3 + 2 seater sofa set with a matching tufted glass-top table. Deep button tufting, rolled arms and bolster and scatter cushions.",
+  "meta": "Rio Swan Chesterfield 3 + 2 seater sofa set with matching table, 3 seater 200 cm and 2 seater 165 cm, £749. Deep button tufting and rolled arms. Order on WhatsApp.",
+  "coloursLead": "The Rio Swan set with table is available in the colours shown. The photos show the sofa set; the matching table is included in the price. Message us if you’d like a different colour.",
+  "detailsLead": "A traditional Chesterfield sofa set with a matching tufted table.",
+  "colours": [
+   {
+    "id": "stone",
+    "label": "Stone",
+    "name": "Stone",
+    "trim": "Velvet",
+    "swatch": "#C9C5BF",
+    "images": [
+     "images/rio-swan-set-stone.webp"
+    ]
+   },
+   {
+    "id": "cream",
+    "label": "Cream",
+    "name": "Cream",
+    "trim": "Soft fabric",
+    "swatch": "#E5DFD4",
+    "images": [
+     "images/rio-swan-set-cream.webp"
+    ]
+   },
+   {
+    "id": "beige",
+    "label": "Beige",
+    "name": "Beige",
+    "trim": "Woven fabric",
+    "swatch": "#D9CFC0",
+    "images": [
+     "images/rio-swan-set-beige.webp"
+    ]
+   },
+   {
+    "id": "mink",
+    "label": "Mink",
+    "name": "Mink",
+    "trim": "Velvet",
+    "swatch": "#A69B92",
+    "images": [
+     "images/rio-swan-set-mink.webp"
+    ]
+   },
+   {
+    "id": "dark-grey",
+    "label": "Dark Grey",
+    "name": "Dark Grey",
+    "trim": "Velvet",
+    "swatch": "#55565A",
+    "images": [
+     "images/rio-swan-set-dark-grey-1.webp",
+     "images/rio-swan-set-dark-grey-2.webp"
+    ],
+    "note": "Photos show round pleated cushions and tied bolsters."
+   },
+   {
+    "id": "dark-green",
+    "label": "Dark Green",
+    "name": "Dark Green",
+    "trim": "Leather-look",
+    "swatch": "#2E3A33",
+    "images": [
+     "images/rio-swan-set-dark-green.webp"
+    ],
+    "note": "In this photo the second piece is a wide single-seat chair."
+   }
+  ],
+  "features": [
+   [
+    "◆",
+    "Deep button tufting",
+    "Classic Chesterfield buttoning on the rolled arms and around the base."
+   ],
+   [
+    "⌒",
+    "Rolled arms",
+    "Generous rolled arms give the Rio Swan its timeless Chesterfield shape."
+   ],
+   [
+    "◉",
+    "Bolster and scatter cushions",
+    "Bolster and scatter cushions, as pictured."
+   ],
+   [
+    "▣",
+    "Matching table",
+    "A tufted glass-top table to match, included in the price."
+   ]
+  ],
+  "sizeText": "The Rio Swan <b>3 seater</b> measures <b>200 cm</b> wide and the <b>2 seater</b> measures <b>165 cm</b> wide. The price includes the matching table.",
+  "sizeSvg": "<svg viewBox=\"0 0 380 190\" role=\"img\" aria-label=\"3 seater sofa 200 centimetres and 2 seater sofa 165 centimetres wide\">\n        <rect x=\"20\" y=\"70\" width=\"170\" height=\"70\" rx=\"14\" fill=\"#EBE7E4\" stroke=\"#B08D45\" stroke-width=\"3\"/>\n        <rect x=\"210\" y=\"70\" width=\"140\" height=\"70\" rx=\"14\" fill=\"#EBE7E4\" stroke=\"#B08D45\" stroke-width=\"3\"/>\n        <g stroke=\"#1E1E22\" stroke-width=\"1.5\" fill=\"#1E1E22\" font-family=\"system-ui,sans-serif\" font-size=\"14\" text-anchor=\"middle\">\n          <line x1=\"20\" y1=\"48\" x2=\"190\" y2=\"48\"/><line x1=\"20\" y1=\"42\" x2=\"20\" y2=\"54\"/><line x1=\"190\" y1=\"42\" x2=\"190\" y2=\"54\"/>\n          <text x=\"105\" y=\"38\" stroke=\"none\">200 cm</text>\n          <line x1=\"210\" y1=\"48\" x2=\"350\" y2=\"48\"/><line x1=\"210\" y1=\"42\" x2=\"210\" y2=\"54\"/><line x1=\"350\" y1=\"42\" x2=\"350\" y2=\"54\"/>\n          <text x=\"280\" y=\"38\" stroke=\"none\">165 cm</text>\n          <text x=\"105\" y=\"112\" stroke=\"none\" font-size=\"13\" fill=\"#6B6B72\">3 seater</text>\n          <text x=\"280\" y=\"112\" stroke=\"none\" font-size=\"13\" fill=\"#6B6B72\">2 seater</text>\n        </g>\n      </svg>",
+  "photoNote": "Photos show the sofa set. The matching table is included in the price."
+ },
+ {
   "id": "u-shape-sofa",
   "file": "u-shape-sofa.html",
   "name": "U Shape Sofa",
