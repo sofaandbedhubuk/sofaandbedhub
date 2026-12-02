@@ -219,28 +219,10 @@ window.PRODUCTS = [
   "price": 599,
   "size": "",
   "unit": "3 seater sofa bed",
-  "options": [
-   {
-    "id": "3",
-    "label": "3 Seater",
-    "price": 599,
-    "unit": "3 seater sofa bed",
-    "waName": "Khalifa 3 seater sofa bed",
-    "note": ""
-   },
-   {
-    "id": "32",
-    "label": "3 + 2 Seater set",
-    "price": 849,
-    "unit": "3 + 2 seater sofa bed set",
-    "waName": "Khalifa 3 + 2 seater sofa bed set",
-    "note": "The set comes with a matching 2 seater. Photos show the 3 seater sofa bed."
-   }
-  ],
-  "cardMeta": "3 Seater or 3 + 2 Seater set · All colours",
+  "cardMeta": "3 seater sofa bed · All colours",
   "waName": "Khalifa 3 seater sofa bed",
-  "lead": "A Chesterfield sofa with a bed built in. Deep button tufting, pleated rolled arms and metal trim, in the colour of your choice. Choose the 3 seater, or the 3 + 2 seater set.",
-  "meta": "Khalifa 3 seater Chesterfield sofa bed £599, or the 3 + 2 seater set £849. Deep button tufting, pleated arms and metal trim. Available in all colours. Order on WhatsApp.",
+  "lead": "A Chesterfield sofa with a bed built in. Deep button tufting, pleated rolled arms and metal trim, in the colour of your choice.",
+  "meta": "Khalifa 3 seater Chesterfield sofa bed, £599. Deep button tufting, pleated arms and metal trim. Available in all colours. Order on WhatsApp.",
   "colours": [
    {
     "id": "mocha",
@@ -350,6 +332,130 @@ window.PRODUCTS = [
   ],
   "sizeText": "",
   "photoNote": "Photos show the bed opened out."
+ },
+ {
+  "id": "khalifa-3-2-seater-sofa-bed",
+  "file": "khalifa-3-2-seater-sofa-bed.html",
+  "name": "Khalifa 3 + 2 Seater Sofa Bed Set",
+  "title": "Khalifa 3 + 2 Seater Sofa Bed Set",
+  "kind": "Chesterfield Sofa Bed Set",
+  "price": 849,
+  "size": "",
+  "unit": "3 + 2 seater sofa bed set",
+  "cardMeta": "3 + 2 seater set · All colours",
+  "waName": "Khalifa 3 + 2 seater sofa bed set",
+  "lead": "The Khalifa Chesterfield sofa bed as a 3 + 2 seater set: a 3 seater sofa bed with a matching 2 seater. Deep button tufting, pleated rolled arms and metal trim, in the colour of your choice. Photos show the 3 seater sofa bed.",
+  "meta": "Khalifa 3 + 2 seater Chesterfield sofa bed set, £849. Deep button tufting, pleated arms and metal trim. Available in all colours. Order on WhatsApp.",
+  "colours": [
+   {
+    "id": "mocha",
+    "label": "Mocha",
+    "name": "Mocha",
+    "trim": "Gold trim",
+    "swatch": "#9E7F69",
+    "images": [
+     "images/khalifa-3-seater-sofa-bed-mocha-1.webp",
+     "images/khalifa-3-seater-sofa-bed-mocha-2.webp",
+     "images/khalifa-3-seater-sofa-bed-mocha-3.webp",
+     "images/khalifa-3-seater-sofa-bed-mocha-4.webp"
+    ]
+   },
+   {
+    "id": "taupe",
+    "label": "Taupe",
+    "name": "Taupe",
+    "trim": "Gold trim",
+    "swatch": "#A89684",
+    "images": [
+     "images/khalifa-3-seater-sofa-bed-taupe.webp"
+    ]
+   },
+   {
+    "id": "grey",
+    "label": "Grey",
+    "name": "Grey",
+    "trim": "Gold trim",
+    "swatch": "#A09A90",
+    "images": [
+     "images/khalifa-3-seater-sofa-bed-grey.webp"
+    ]
+   },
+   {
+    "id": "cream",
+    "label": "Cream",
+    "name": "Cream",
+    "trim": "Gold trim",
+    "swatch": "#EDE7D8",
+    "images": [
+     "images/khalifa-3-seater-sofa-bed-cream-2.webp"
+    ]
+   },
+   {
+    "id": "light-grey",
+    "label": "Light Grey",
+    "name": "Light Grey",
+    "trim": "Gold trim",
+    "swatch": "#C4C8CD",
+    "images": [
+     "images/khalifa-3-seater-sofa-bed-light-grey.webp"
+    ]
+   },
+   {
+    "id": "dark-grey",
+    "label": "Dark Grey",
+    "name": "Dark Grey",
+    "trim": "Silver trim",
+    "swatch": "#4B4D52",
+    "images": [
+     "images/khalifa-3-seater-sofa-bed-dark-grey.webp"
+    ]
+   },
+   {
+    "id": "burgundy",
+    "label": "Burgundy",
+    "name": "Burgundy",
+    "trim": "Silver trim",
+    "swatch": "#5A1A24",
+    "images": [
+     "images/khalifa-3-seater-sofa-bed-burgundy.webp"
+    ]
+   },
+   {
+    "id": "navy",
+    "label": "Navy",
+    "name": "Navy",
+    "trim": "Silver trim",
+    "swatch": "#2F3A4C",
+    "images": [
+     "images/khalifa-3-seater-sofa-bed-navy.webp"
+    ]
+   }
+  ],
+  "features": [
+   [
+    "⇔",
+    "Built-in bed",
+    "Turns into a bed when you need it. Photos show the bed opened out."
+   ],
+   [
+    "◆",
+    "Deep button tufting",
+    "Classic Chesterfield tufting across the back, seat front and arms."
+   ],
+   [
+    "≋",
+    "Pleated rolled arms",
+    "Soft, curved arms with fine pleating and a metal edge line."
+   ],
+   [
+    "▬",
+    "Gold or silver trim",
+    "Polished metal trim along the base and arms, plus matching metal-stripe cushions as pictured."
+   ]
+  ],
+  "sizeText": "",
+  "photoNote": "Photos show the bed opened out.",
+  "coloursLead": "The Khalifa 3 + 2 seater set is available in every colour. Photos show the 3 seater sofa bed. Tap a sofa to see it up close, or message us for a colour that isn’t shown."
  },
  {
   "id": "verona-corner-sofa",
