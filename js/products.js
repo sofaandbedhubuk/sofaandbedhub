@@ -350,5 +350,174 @@ window.PRODUCTS = [
   ],
   "sizeText": "",
   "photoNote": "Photos show the bed opened out."
+ },
+ {
+  "id": "verona-corner-sofa",
+  "file": "verona-corner-sofa.html",
+  "name": "Verona Corner Sofa",
+  "title": "Verona Corner Sofa",
+  "kind": "Fabric Corner Sofa",
+  "price": 499,
+  "size": "240 × 240 cm",
+  "dim": "240",
+  "unit": "corner sofa",
+  "waName": "Verona corner sofa (240 x 240 cm)",
+  "cardMeta": "240 × 240 cm · 12 colours",
+  "coloursText": "12 colours",
+  "lead": "A generous fabric corner sofa with soft scroll arms and plump scatter-back cushions, in the colour and fabric of your choice.",
+  "meta": "Verona corner sofa, 240 × 240 cm, £499. Scroll arms and scatter-back cushions in 12 colours. Order on WhatsApp.",
+  "coloursLead": "The Verona is available in the colours shown. Tap a sofa to see it up close, or message us if you’d like a different colour.",
+  "detailsLead": "A relaxed, roomy corner sofa for everyday family life.",
+  "colours": [
+   {
+    "id": "grey",
+    "label": "Grey",
+    "name": "Grey",
+    "trim": "Tartan cushions",
+    "swatch": "#8C8E93",
+    "images": [
+     "images/verona-corner-sofa-grey-1.webp",
+     "images/verona-corner-sofa-grey-3.webp",
+     "images/verona-corner-sofa-grey-2.webp"
+    ]
+   },
+   {
+    "id": "light-grey",
+    "label": "Light Grey",
+    "name": "Light Grey",
+    "trim": "Tartan cushions",
+    "swatch": "#BBB9B6",
+    "images": [
+     "images/verona-corner-sofa-light-grey-1.webp",
+     "images/verona-corner-sofa-light-grey-2.webp"
+    ]
+   },
+   {
+    "id": "silver-grey",
+    "label": "Silver Grey",
+    "name": "Silver Grey",
+    "trim": "Tartan cushions",
+    "swatch": "#8A929C",
+    "images": [
+     "images/verona-corner-sofa-silver-grey.webp"
+    ]
+   },
+   {
+    "id": "slate-grey",
+    "label": "Slate Grey",
+    "name": "Slate Grey",
+    "trim": "Plain cushions",
+    "swatch": "#66666A",
+    "images": [
+     "images/verona-corner-sofa-slate-grey.webp"
+    ]
+   },
+   {
+    "id": "dark-grey",
+    "label": "Dark Grey",
+    "name": "Dark Grey",
+    "trim": "Tartan cushions",
+    "swatch": "#55565A",
+    "images": [
+     "images/verona-corner-sofa-dark-grey-1.webp",
+     "images/verona-corner-sofa-dark-grey-2.webp"
+    ],
+    "note": "One photo shows the matching footstool. Ask us about it."
+   },
+   {
+    "id": "dark-grey-silver",
+    "label": "Dark Grey (Silver Cushions)",
+    "name": "Dark Grey",
+    "trim": "Silver cushions",
+    "swatch": "#5A5B60",
+    "images": [
+     "images/verona-corner-sofa-dark-grey-silver.webp"
+    ]
+   },
+   {
+    "id": "charcoal",
+    "label": "Charcoal",
+    "name": "Charcoal",
+    "trim": "Studded arms",
+    "swatch": "#3F4043",
+    "images": [
+     "images/verona-corner-sofa-charcoal.webp"
+    ]
+   },
+   {
+    "id": "graphite",
+    "label": "Graphite",
+    "name": "Graphite",
+    "trim": "Suede finish",
+    "swatch": "#4A4749",
+    "images": [
+     "images/verona-corner-sofa-graphite.webp"
+    ]
+   },
+   {
+    "id": "black",
+    "label": "Black",
+    "name": "Black",
+    "trim": "Studded arms",
+    "swatch": "#151517",
+    "images": [
+     "images/verona-corner-sofa-black.webp"
+    ]
+   },
+   {
+    "id": "beige",
+    "label": "Beige",
+    "name": "Beige",
+    "trim": "Cream cushions",
+    "swatch": "#B7A58F",
+    "images": [
+     "images/verona-corner-sofa-beige.webp"
+    ]
+   },
+   {
+    "id": "cream",
+    "label": "Cream",
+    "name": "Cream",
+    "trim": "Plain cushions",
+    "swatch": "#E2D9C7",
+    "images": [
+     "images/verona-corner-sofa-cream.webp"
+    ]
+   },
+   {
+    "id": "green",
+    "label": "Green",
+    "name": "Green",
+    "trim": "Tartan cushions",
+    "swatch": "#6B7F3A",
+    "images": [
+     "images/verona-corner-sofa-green.webp"
+    ]
+   }
+  ],
+  "features": [
+   [
+    "◆",
+    "Scroll arms",
+    "Soft rolled arms, button-tufted on most colours, for a classic look."
+   ],
+   [
+    "▣",
+    "Scatter-back cushions",
+    "Plump back cushions and a deep seat. Tartan and stag-print scatter cushions on some colours."
+   ],
+   [
+    "⌐",
+    "Corner design",
+    "A generous corner shape that makes the most of the corner of your room."
+   ],
+   [
+    "≋",
+    "Choice of fabrics",
+    "Crushed velvet, velvet, suede and linen-style fabrics, as pictured."
+   ]
+  ],
+  "sizeText": "The Verona corner sofa measures <b>240 cm × 240 cm</b> on both sides, a generous size for a family living room.",
+  "photoNote": ""
  }
 ];
