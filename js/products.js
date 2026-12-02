@@ -765,6 +765,125 @@ window.PRODUCTS = [
   "photoNote": ""
  },
  {
+  "id": "u-shape-sofa",
+  "file": "u-shape-sofa.html",
+  "name": "U Shape Sofa",
+  "title": "U Shape Sofa",
+  "kind": "U-Shape Corner Sofa",
+  "price": 599,
+  "size": "190 × 310 × 190 cm",
+  "altTrim": false,
+  "unit": "U shape sofa",
+  "waName": "U shape sofa (190 x 310 x 190 cm)",
+  "cardMeta": "190 × 310 × 190 cm · 7 colours",
+  "coloursText": "7 colours",
+  "lead": "A generous U-shaped sofa with a chaise on one side and a footstool on the other, plenty of soft back cushions and a choice of fabrics. Room for the whole family to stretch out.",
+  "meta": "U shape sofa with chaise and footstool, 190 × 310 × 190 cm, £599. Available in 7 colours and fabrics. Order on WhatsApp.",
+  "coloursLead": "The U shape sofa is available in the colours shown. Tap a sofa to see it up close, or message us if you’d like a different colour.",
+  "detailsLead": "A roomy, relaxed U-shaped sofa for family living rooms.",
+  "colours": [
+   {
+    "id": "cream",
+    "label": "Cream",
+    "name": "Cream",
+    "trim": "Bouclé",
+    "swatch": "#E9E3D8",
+    "images": [
+     "images/u-shape-sofa-cream.webp"
+    ]
+   },
+   {
+    "id": "light-grey",
+    "label": "Light Grey",
+    "name": "Light Grey",
+    "trim": "Chenille",
+    "swatch": "#B9B9B8",
+    "images": [
+     "images/u-shape-sofa-light-grey-1.webp",
+     "images/u-shape-sofa-light-grey-2.webp"
+    ]
+   },
+   {
+    "id": "silver-grey",
+    "label": "Silver Grey",
+    "name": "Silver Grey",
+    "trim": "Crushed velvet",
+    "swatch": "#9EA4AC",
+    "images": [
+     "images/u-shape-sofa-silver-grey.webp"
+    ]
+   },
+   {
+    "id": "grey",
+    "label": "Grey",
+    "name": "Grey",
+    "trim": "Crushed velvet",
+    "swatch": "#A09C99",
+    "images": [
+     "images/u-shape-sofa-grey.webp"
+    ]
+   },
+   {
+    "id": "dark-grey",
+    "label": "Dark Grey",
+    "name": "Dark Grey",
+    "trim": "Crushed velvet",
+    "swatch": "#6B6C6E",
+    "images": [
+     "images/u-shape-sofa-dark-grey.webp"
+    ],
+    "note": "Photo shows an extra loose footstool. Ask us about it."
+   },
+   {
+    "id": "charcoal",
+    "label": "Charcoal",
+    "name": "Charcoal",
+    "trim": "Velvet",
+    "swatch": "#3A3F4A",
+    "images": [
+     "images/u-shape-sofa-charcoal.webp"
+    ]
+   },
+   {
+    "id": "mink",
+    "label": "Mink",
+    "name": "Mink",
+    "trim": "Crushed velvet",
+    "swatch": "#A59C90",
+    "images": [
+     "images/u-shape-sofa-mink-1.webp",
+     "images/u-shape-sofa-mink-2.webp"
+    ],
+    "note": "The second photo shows patterned scatter cushions."
+   }
+  ],
+  "features": [
+   [
+    "⊔",
+    "U-shape layout",
+    "A wide U shape that wraps around the room, with seating on three sides."
+   ],
+   [
+    "▣",
+    "Chaise and footstool",
+    "A chaise on one side and a footstool on the other, ideal for stretching out."
+   ],
+   [
+    "◉",
+    "Soft back cushions",
+    "Plump scatter back cushions for a relaxed, comfortable feel, as pictured."
+   ],
+   [
+    "≋",
+    "Choice of fabrics",
+    "Bouclé, chenille, velvet or crushed velvet, depending on the colour."
+   ]
+  ],
+  "sizeText": "The U shape sofa measures <b>190 cm × 310 cm × 190 cm</b>: 310 cm across the back, with 190 cm on each side.",
+  "sizeSvg": "<svg viewBox=\"0 0 380 320\" role=\"img\" aria-label=\"U shape sofa measuring 190 by 310 by 190 centimetres\">\n        <path d=\"M60 50 H320 V270 H240 V130 H140 V270 H60 Z\" fill=\"#EBE7E4\" stroke=\"#B08D45\" stroke-width=\"3\" stroke-linejoin=\"round\"/>\n        <g stroke=\"#1E1E22\" stroke-width=\"1.5\" fill=\"#1E1E22\" font-family=\"system-ui,sans-serif\" font-size=\"14\" text-anchor=\"middle\">\n          <line x1=\"60\" y1=\"28\" x2=\"320\" y2=\"28\"/><line x1=\"60\" y1=\"22\" x2=\"60\" y2=\"34\"/><line x1=\"320\" y1=\"22\" x2=\"320\" y2=\"34\"/>\n          <text x=\"190\" y=\"20\" stroke=\"none\">310 cm</text>\n          <line x1=\"34\" y1=\"50\" x2=\"34\" y2=\"270\"/><line x1=\"28\" y1=\"50\" x2=\"40\" y2=\"50\"/><line x1=\"28\" y1=\"270\" x2=\"40\" y2=\"270\"/>\n          <text x=\"16\" y=\"160\" stroke=\"none\" transform=\"rotate(-90 16 160)\">190 cm</text>\n          <line x1=\"346\" y1=\"50\" x2=\"346\" y2=\"270\"/><line x1=\"340\" y1=\"50\" x2=\"352\" y2=\"50\"/><line x1=\"340\" y1=\"270\" x2=\"352\" y2=\"270\"/>\n          <text x=\"368\" y=\"160\" stroke=\"none\" transform=\"rotate(90 368 160)\">190 cm</text>\n        </g>\n      </svg>",
+  "photoNote": "Photos show the chaise on the right-hand side."
+ },
+ {
   "id": "chesterfield-coffee-table",
   "file": "chesterfield-coffee-table.html",
   "name": "Chesterfield Coffee Table",
