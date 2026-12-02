@@ -765,6 +765,111 @@ window.PRODUCTS = [
   "photoNote": ""
  },
  {
+  "id": "lilly-u-shape-sofa",
+  "file": "lilly-u-shape-sofa.html",
+  "name": "Lilly U Shape Sofa",
+  "title": "Lilly U Shape Sofa",
+  "kind": "Channel-Tufted U-Shape Sofa",
+  "price": 749,
+  "size": "190 × 310 × 190 cm",
+  "altTrim": false,
+  "unit": "U shape sofa",
+  "waName": "Lilly U shape sofa (190 x 310 x 190 cm)",
+  "cardMeta": "190 × 310 × 190 cm · 6 colours",
+  "coloursText": "6 colours",
+  "lead": "A big, modern U-shaped sofa with a chaise at each end, vertical channel-tufted base and arms, and bolster and scatter cushions. Room for the whole family to stretch out.",
+  "meta": "Lilly U shape sofa, 190 × 310 × 190 cm, £749. Channel-tufted U-shaped sofa with two chaise ends in 6 colours. Order on WhatsApp.",
+  "coloursLead": "The Lilly U shape sofa is available in the colours shown. Tap a sofa to see it up close, or message us if you’d like a different colour.",
+  "detailsLead": "A contemporary U-shaped sofa with a soft, rich finish.",
+  "colours": [
+   {
+    "id": "cream",
+    "label": "Cream",
+    "name": "Cream",
+    "trim": "Bouclé, dark piping",
+    "swatch": "#E9E3D8",
+    "images": [
+     "images/lilly-u-shape-sofa-cream.webp"
+    ]
+   },
+   {
+    "id": "beige",
+    "label": "Beige",
+    "name": "Beige",
+    "trim": "Velvet",
+    "swatch": "#CFC3A8",
+    "images": [
+     "images/lilly-u-shape-sofa-beige.webp"
+    ]
+   },
+   {
+    "id": "mink",
+    "label": "Mink",
+    "name": "Mink",
+    "trim": "Velvet",
+    "swatch": "#A59C90",
+    "images": [
+     "images/lilly-u-shape-sofa-mink.webp"
+    ]
+   },
+   {
+    "id": "grey",
+    "label": "Grey",
+    "name": "Grey",
+    "trim": "Velvet, white piping",
+    "swatch": "#8C8E92",
+    "images": [
+     "images/lilly-u-shape-sofa-grey.webp"
+    ]
+   },
+   {
+    "id": "dark-grey",
+    "label": "Dark Grey",
+    "name": "Dark Grey",
+    "trim": "Velvet, light piping",
+    "swatch": "#55565A",
+    "images": [
+     "images/lilly-u-shape-sofa-dark-grey.webp"
+    ]
+   },
+   {
+    "id": "chocolate",
+    "label": "Chocolate",
+    "name": "Chocolate",
+    "trim": "Suede-look",
+    "swatch": "#4E3427",
+    "images": [
+     "images/lilly-u-shape-sofa-chocolate.webp"
+    ]
+   }
+  ],
+  "features": [
+   [
+    "≡",
+    "Channel-tufted design",
+    "Vertical ribbed channels on the arms and base give the Lilly its modern, sculpted look."
+   ],
+   [
+    "⊔",
+    "U-shape layout",
+    "A wide U shape with a chaise at each end and seating on three sides."
+   ],
+   [
+    "◉",
+    "Bolster and scatter cushions",
+    "Round bolster cushions and soft scatter cushions, as pictured."
+   ],
+   [
+    "≋",
+    "Soft finish",
+    "A plush, soft fabric finish in the colour of your choice."
+   ]
+  ],
+  "sizeText": "The U shape sofa measures <b>190 cm × 310 cm × 190 cm</b>: 310 cm across the back, with 190 cm on each side.",
+  "sizeSvg": "<svg viewBox=\"0 0 380 320\" role=\"img\" aria-label=\"U shape sofa measuring 190 by 310 by 190 centimetres\">\n        <path d=\"M60 50 H320 V270 H240 V130 H140 V270 H60 Z\" fill=\"#EBE7E4\" stroke=\"#B08D45\" stroke-width=\"3\" stroke-linejoin=\"round\"/>\n        <g stroke=\"#1E1E22\" stroke-width=\"1.5\" fill=\"#1E1E22\" font-family=\"system-ui,sans-serif\" font-size=\"14\" text-anchor=\"middle\">\n          <line x1=\"60\" y1=\"28\" x2=\"320\" y2=\"28\"/><line x1=\"60\" y1=\"22\" x2=\"60\" y2=\"34\"/><line x1=\"320\" y1=\"22\" x2=\"320\" y2=\"34\"/>\n          <text x=\"190\" y=\"20\" stroke=\"none\">310 cm</text>\n          <line x1=\"34\" y1=\"50\" x2=\"34\" y2=\"270\"/><line x1=\"28\" y1=\"50\" x2=\"40\" y2=\"50\"/><line x1=\"28\" y1=\"270\" x2=\"40\" y2=\"270\"/>\n          <text x=\"16\" y=\"160\" stroke=\"none\" transform=\"rotate(-90 16 160)\">190 cm</text>\n          <line x1=\"346\" y1=\"50\" x2=\"346\" y2=\"270\"/><line x1=\"340\" y1=\"50\" x2=\"352\" y2=\"50\"/><line x1=\"340\" y1=\"270\" x2=\"352\" y2=\"270\"/>\n          <text x=\"368\" y=\"160\" stroke=\"none\" transform=\"rotate(90 368 160)\">190 cm</text>\n        </g>\n      </svg>",
+  "photoNote": "Photos show the near chaise on the right-hand side."
+ },
+ {
   "id": "rio-swan-corner-sofa",
   "file": "rio-swan-corner-sofa.html",
   "name": "Rio Swan Corner Sofa",
