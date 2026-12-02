@@ -3,11 +3,11 @@
   var P = (window.PRODUCTS || []).filter(function(p){ return p.id === document.querySelector("[data-product]").dataset.product; })[0];
   if(!P) return;
   var $ = function(s){ return document.querySelector(s); };
-  var current = P.colours[0], imgIndex = 0;
+  var current = P.colours[0], imgIndex = 0, opt = P.options ? P.options[0] : null;
 
   function message(){
-    return "Hi Sofa and Bed Hub, I'd like to order the " + P.waName + " in " + current.name +
-           " (" + current.trim.toLowerCase() + ") at £" + P.price + ". Is it available?";
+    return "Hi Sofa and Bed Hub, I'd like to order the " + (opt ? opt.waName : P.waName) + " in " + current.name +
+           " (" + current.trim.toLowerCase() + ") at £" + (opt ? opt.price : P.price) + ". Is it available?";
   }
 
   function show(){
@@ -16,7 +16,13 @@
     m.alt = P.title + " in " + current.name.toLowerCase() + " with " + current.trim.toLowerCase();
     $("#colourName").textContent = current.name + " · " + current.trim;
     $("#note").textContent = current.note || "";
-    document.querySelectorAll(".chip").forEach(function(c){ c.setAttribute("aria-pressed", c.dataset.id === current.id); });
+    document.querySelectorAll("#chips .chip").forEach(function(c){ c.setAttribute("aria-pressed", c.dataset.id === current.id); });
+    if(opt){
+      $("#priceVal").textContent = "£" + opt.price; $("#unitVal").textContent = opt.unit;
+      $("#optName").textContent = opt.label; $("#optNote").textContent = opt.note || "";
+      $("#mbarPrice").textContent = "£" + opt.price; $("#mbarSub").textContent = opt.label;
+      document.querySelectorAll("#opts .chip").forEach(function(c){ c.setAttribute("aria-pressed", c.dataset.id === opt.id); });
+    }
     var t = $("#thumbs"); t.innerHTML = "";
     if(imgs.length > 1){
       imgs.forEach(function(src, i){
@@ -54,6 +60,16 @@
     k.onclick = function(){ choose(c.id, true); };
     $("#grid").appendChild(k);
   });
+
+  if(P.options){
+    P.options.forEach(function(o){
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "chip"; b.dataset.id = o.id;
+      b.textContent = o.label + " · £" + o.price;
+      b.onclick = function(){ opt = o; show(); };
+      $("#opts").appendChild(b);
+    });
+  }
 
   $("#stage").onclick = function(){ window.openLightbox($("#main").src); };
   show();
