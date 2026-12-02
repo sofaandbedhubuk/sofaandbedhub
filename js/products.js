@@ -531,10 +531,28 @@ window.PRODUCTS = [
   "dim": "240",
   "unit": "corner sofa",
   "waName": "Lilly corner sofa (240 x 240 cm)",
-  "cardMeta": "240 × 240 cm · 4 colours",
-  "coloursText": "4 colours",
+  "options": [
+   {
+    "id": "corner",
+    "label": "Corner sofa",
+    "price": 649,
+    "unit": "corner sofa",
+    "waName": "Lilly corner sofa (240 x 240 cm)",
+    "note": ""
+   },
+   {
+    "id": "table",
+    "label": "Corner sofa + table",
+    "price": 730,
+    "unit": "corner sofa with table",
+    "waName": "Lilly corner sofa with table (240 x 240 cm)",
+    "note": "Includes the matching ribbed table, as pictured in the cream photo."
+   }
+  ],
+  "cardMeta": "240 × 240 cm · 5 colours",
+  "coloursText": "5 colours",
   "lead": "A modern velvet corner sofa with channel-tufted arms and base, finished with round bolster cushions and soft scatter cushions.",
-  "meta": "Lilly corner sofa, 240 × 240 cm, £649. Channel-tufted velvet corner sofa in 4 colours. Order on WhatsApp.",
+  "meta": "Lilly corner sofa, 240 × 240 cm, from £649, or £730 with the matching table. Channel-tufted velvet corner sofa in 5 colours. Order on WhatsApp.",
   "coloursLead": "The Lilly is available in the colours shown. Tap a sofa to see it up close, or message us if you’d like a different colour.",
   "detailsLead": "A contemporary corner sofa with a soft, rich velvet finish.",
   "colours": [
@@ -546,6 +564,16 @@ window.PRODUCTS = [
     "swatch": "#B4B6B6",
     "images": [
      "images/lilly-corner-sofa-light-grey.webp"
+    ]
+   },
+   {
+    "id": "cream",
+    "label": "Cream",
+    "name": "Cream",
+    "trim": "Velvet",
+    "swatch": "#CFC4B6",
+    "images": [
+     "images/lilly-corner-sofa-cream.webp"
     ]
    },
    {
