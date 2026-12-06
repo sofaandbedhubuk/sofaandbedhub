@@ -458,6 +458,111 @@ window.PRODUCTS = [
   "coloursLead": "The Khalifa 3 + 2 seater set is available in every colour. Photos show the 3 seater sofa bed. Tap a sofa to see it up close, or message us for a colour that isn’t shown."
  },
  {
+  "id": "khalifa-3-2-seater-sofa-set",
+  "file": "khalifa-3-2-seater-sofa-set.html",
+  "name": "Khalifa 3 + 2 Seater Sofa Set",
+  "title": "Khalifa 3 + 2 Seater Sofa Set",
+  "kind": "Chesterfield Sofa Set",
+  "price": 699,
+  "size": "",
+  "unit": "3 + 2 seater sofa set",
+  "waName": "Khalifa 3 + 2 seater sofa set",
+  "cardMeta": "3 + 2 seater set · 6 colours",
+  "coloursText": "6 colours",
+  "lead": "The Khalifa Chesterfield 3 + 2 seater sofa set in soft velvet. Deep button tufting with crystal buttons, pleated rolled arms and gold trim, with gold-stripe cushions.",
+  "meta": "Khalifa 3 + 2 seater Chesterfield sofa set, £699. Deep button tufting, crystal buttons, pleated arms and gold trim in 6 colours. Order on WhatsApp.",
+  "coloursLead": "The Khalifa 3 + 2 seater set is shown in the colours below. Tap a sofa to see it up close, or message us if you’d like a different colour.",
+  "detailsLead": "A traditional Chesterfield sofa set with a touch of gold.",
+  "colours": [
+   {
+    "id": "cream",
+    "label": "Cream",
+    "name": "Cream",
+    "trim": "Gold trim",
+    "swatch": "#E7E2D6",
+    "images": [
+     "images/khalifa-set-cream.webp"
+    ]
+   },
+   {
+    "id": "grey",
+    "label": "Grey",
+    "name": "Grey",
+    "trim": "Gold trim",
+    "swatch": "#8A8C8E",
+    "images": [
+     "images/khalifa-set-grey.webp"
+    ]
+   },
+   {
+    "id": "camel",
+    "label": "Camel",
+    "name": "Camel",
+    "trim": "Gold legs",
+    "swatch": "#B98F6A",
+    "images": [
+     "images/khalifa-set-camel.webp"
+    ]
+   },
+   {
+    "id": "royal-blue",
+    "label": "Royal Blue",
+    "name": "Royal Blue",
+    "trim": "Gold trim",
+    "swatch": "#1B2F8A",
+    "images": [
+     "images/khalifa-set-royal-blue.webp"
+    ]
+   },
+   {
+    "id": "teal",
+    "label": "Teal",
+    "name": "Teal",
+    "trim": "Gold trim",
+    "swatch": "#1B8E92",
+    "images": [
+     "images/khalifa-set-teal.webp"
+    ],
+    "note": "Photo shows a 3 seater and a matching armchair. Ask us about the armchair."
+   },
+   {
+    "id": "peacock-blue",
+    "label": "Peacock Blue",
+    "name": "Peacock Blue",
+    "trim": "Gold trim",
+    "swatch": "#1F8AA6",
+    "images": [
+     "images/khalifa-set-peacock-blue.webp"
+    ],
+    "note": "Photo shows a 2 seater and a matching armchair. Ask us about the armchair."
+   }
+  ],
+  "features": [
+   [
+    "◆",
+    "Deep button tufting",
+    "Classic Chesterfield buttoning across the back and seat front, with crystal buttons."
+   ],
+   [
+    "⌒",
+    "Pleated rolled arms",
+    "Soft, curved arms with fine pleating and a gold edge line."
+   ],
+   [
+    "▬",
+    "Gold trim",
+    "Gold metal trim around the base, and gold legs on the camel set."
+   ],
+   [
+    "◉",
+    "Gold-stripe cushions",
+    "Matching cushions with a gold stripe, as pictured."
+   ]
+  ],
+  "sizeText": "",
+  "photoNote": "Photos show the sofa set."
+ },
+ {
   "id": "verona-corner-sofa",
   "file": "verona-corner-sofa.html",
   "name": "Verona Corner Sofa",
