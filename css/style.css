@@ -279,3 +279,6 @@ html{scroll-padding-top:150px}
 .callout{background:var(--frame);border:1px solid var(--line);border-radius:var(--radius);padding:28px;margin-top:40px;text-align:center}
 .callout h2{margin:0 0 6px;font-size:1.35rem}
 .callout .btn{margin-top:10px;color:#fff;text-decoration:none}
+.ddp a.gl{padding:11px 12px}
+.ddp a.gl b{font-weight:500}
+@media(min-width:1021px){.dd:last-of-type .ddp,.dd:nth-last-of-type(1) .ddp{left:auto;right:0}}
