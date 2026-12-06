@@ -1336,6 +1336,172 @@ window.PRODUCTS = [
   "photoNote": "Photos show the chaise on the right-hand side."
  },
  {
+  "id": "borius-sofa",
+  "file": "borius-sofa.html",
+  "name": "Borius Sofa",
+  "title": "Borius Sofa",
+  "kind": "Fabric Sofa",
+  "price": 849,
+  "size": "",
+  "altTrim": false,
+  "unit": "sofa",
+  "waName": "Borius sofa",
+  "cardMeta": "Corner sofas, 3 seaters and sets · 11 colours",
+  "coloursText": "11 colours",
+  "lead": "The Borius is a modern sofa with wide block arms, clean lines and plump back cushions. It is shown here as corner sofas, a 3 seater, a 2 seater and sets, in a choice of fabrics and colours.",
+  "meta": "Borius sofa, £849. Wide block arms and plump back cushions, shown as corner, 3 seater, 2 seater and set layouts in 11 colours. Order on WhatsApp.",
+  "coloursLead": "The Borius is shown in the colours below, each in the layout pictured. Tap a sofa to see it up close, or message us for the layout and colour you’d like.",
+  "detailsLead": "A relaxed, modern sofa with a generous seat and soft back cushions.",
+  "colours": [
+   {
+    "id": "cream",
+    "label": "Cream",
+    "name": "Cream",
+    "trim": "Chenille",
+    "swatch": "#E6DFD0",
+    "images": [
+     "images/borius-sofa-cream.webp"
+    ],
+    "note": "Pictured as a corner sofa with footstool."
+   },
+   {
+    "id": "stone",
+    "label": "Stone",
+    "name": "Stone",
+    "trim": "Black piping",
+    "swatch": "#C9C5BF",
+    "images": [
+     "images/borius-sofa-stone.webp"
+    ],
+    "note": "Pictured as a 3 seater, armchair and footstool."
+   },
+   {
+    "id": "mink",
+    "label": "Mink",
+    "name": "Mink",
+    "trim": "Velvet",
+    "swatch": "#A69B92",
+    "images": [
+     "images/borius-sofa-mink.webp"
+    ],
+    "note": "Pictured as a 3 seater."
+   },
+   {
+    "id": "vanilla",
+    "label": "Vanilla",
+    "name": "Vanilla",
+    "trim": "Chrome feet",
+    "swatch": "#EFE4CC",
+    "images": [
+     "images/borius-sofa-vanilla.webp"
+    ],
+    "note": "Pictured as a corner sofa."
+   },
+   {
+    "id": "ivory",
+    "label": "Ivory",
+    "name": "Ivory",
+    "trim": "Light piping",
+    "swatch": "#EDEBE8",
+    "images": [
+     "images/borius-sofa-ivory.webp"
+    ],
+    "note": "Pictured as a corner sofa with footstool."
+   },
+   {
+    "id": "sand",
+    "label": "Sand",
+    "name": "Sand",
+    "trim": "Suede-look",
+    "swatch": "#D8C7AE",
+    "images": [
+     "images/borius-sofa-sand.webp"
+    ],
+    "note": "Pictured as a corner sofa with piped scatter cushions."
+   },
+   {
+    "id": "oatmeal",
+    "label": "Oatmeal",
+    "name": "Oatmeal",
+    "trim": "Brown piping",
+    "swatch": "#B9AE9C",
+    "images": [
+     "images/borius-sofa-oatmeal-1.webp",
+     "images/borius-sofa-oatmeal-2.webp"
+    ],
+    "note": "Pictured as two corner sizes."
+   },
+   {
+    "id": "grey",
+    "label": "Grey",
+    "name": "Grey",
+    "trim": "Chrome feet",
+    "swatch": "#8C8E93",
+    "images": [
+     "images/borius-sofa-grey.webp"
+    ],
+    "note": "Pictured as a corner sofa."
+   },
+   {
+    "id": "dark-grey",
+    "label": "Dark Grey",
+    "name": "Dark Grey",
+    "trim": "Velvet",
+    "swatch": "#55565A",
+    "images": [
+     "images/borius-sofa-dark-grey.webp"
+    ],
+    "note": "Pictured as a corner sofa with panelled footstool."
+   },
+   {
+    "id": "charcoal",
+    "label": "Charcoal",
+    "name": "Charcoal",
+    "trim": "Mottled velvet",
+    "swatch": "#4A4A48",
+    "images": [
+     "images/borius-sofa-charcoal.webp"
+    ],
+    "note": "Pictured as a 2 seater."
+   },
+   {
+    "id": "slate",
+    "label": "Slate",
+    "name": "Slate",
+    "trim": "Velvet",
+    "swatch": "#4F5A68",
+    "images": [
+     "images/borius-sofa-slate.webp"
+    ],
+    "note": "Pictured as a 3 + 2 seater set."
+   }
+  ],
+  "features": [
+   [
+    "▣",
+    "Wide block arms",
+    "Squared, generous arms give the Borius its clean, modern shape."
+   ],
+   [
+    "◉",
+    "Soft back cushions",
+    "Plump back cushions for a relaxed, comfortable feel, as pictured."
+   ],
+   [
+    "⊏",
+    "Corners, sofas and sets",
+    "Shown as corner sofas, a 3 seater, a 2 seater and sets. Message us for the layout you need."
+   ],
+   [
+    "≋",
+    "Choice of fabrics",
+    "Velvet, chenille, suede-look and woven fabrics, depending on the colour."
+   ]
+  ],
+  "sizeText": "",
+  "photoNote": "Photos show different layouts of the Borius, from corner sofas to a 3 seater and sets."
+ },
+ {
   "id": "chesterfield-coffee-table",
   "file": "chesterfield-coffee-table.html",
   "name": "Chesterfield Coffee Table",
