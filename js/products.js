@@ -1722,5 +1722,94 @@ window.PRODUCTS = [
   "sizeText": "The square table measures <b>24 × 24 in</b> (about 61 × 61 cm) and the rectangular table measures <b>22 × 30 in</b> (about 56 × 76 cm).",
   "sizeSvg": "<svg viewBox=\"0 0 380 300\" role=\"img\" aria-label=\"Square coffee table 24 by 24 inches and rectangular coffee table 22 by 30 inches\">\n        <rect x=\"30\" y=\"70\" width=\"140\" height=\"140\" rx=\"14\" fill=\"#EBE7E4\" stroke=\"#B08D45\" stroke-width=\"3\"/>\n        <rect x=\"190\" y=\"87\" width=\"170\" height=\"125\" rx=\"14\" fill=\"#EBE7E4\" stroke=\"#B08D45\" stroke-width=\"3\"/>\n        <g font-family=\"system-ui,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#1E1E22\">\n          <text x=\"100\" y=\"146\">24 × 24 in</text>\n          <text x=\"275\" y=\"154\">22 × 30 in</text>\n          <text x=\"100\" y=\"240\" font-size=\"13\" fill=\"#6B6B72\">Square</text>\n          <text x=\"275\" y=\"240\" font-size=\"13\" fill=\"#6B6B72\">Rectangular</text>\n        </g>\n      </svg>",
   "photoNote": ""
+ },
+ {
+  "id": "gold-trim-chesterfield-coffee-table",
+  "file": "gold-trim-chesterfield-coffee-table.html",
+  "name": "Gold Trim Chesterfield Coffee Table",
+  "title": "Gold Trim Chesterfield Coffee Table",
+  "kind": "Upholstered Coffee Table",
+  "price": 0,
+  "size": "",
+  "unit": "coffee table",
+  "waName": "Gold trim Chesterfield coffee table",
+  "cardMeta": "Glass top · 4 colours",
+  "coloursText": "4 colours",
+  "lead": "A deep-buttoned Chesterfield coffee table in soft velvet, with a glass top edged in gold. Shown with crystal buttons and gold legs or dark feet, depending on the colour.",
+  "meta": "Gold trim Chesterfield coffee table with a glass top and deep button tufting, in 4 colours. Message us for the price and order on WhatsApp.",
+  "coloursLead": "Each colour is shown as pictured. Tap a table to see it up close, or message us for the price, size and colour you’d like.",
+  "detailsLead": "A tufted velvet coffee table that works as the centrepiece of your living room.",
+  "colours": [
+   {
+    "id": "taupe",
+    "label": "Taupe",
+    "name": "Taupe",
+    "trim": "Gold legs",
+    "swatch": "#A89A88",
+    "images": [
+     "images/gold-trim-coffee-table-taupe-1.webp",
+     "images/gold-trim-coffee-table-taupe-2.webp",
+     "images/gold-trim-coffee-table-taupe-3.webp"
+    ]
+   },
+   {
+    "id": "grey",
+    "label": "Grey",
+    "name": "Grey",
+    "trim": "Dark feet",
+    "swatch": "#8C9090",
+    "images": [
+     "images/gold-trim-coffee-table-grey-1.webp",
+     "images/gold-trim-coffee-table-grey-2.webp",
+     "images/gold-trim-coffee-table-grey-3.webp"
+    ]
+   },
+   {
+    "id": "stone",
+    "label": "Stone",
+    "name": "Stone",
+    "trim": "Gold legs",
+    "swatch": "#C4BDB0",
+    "images": [
+     "images/gold-trim-coffee-table-stone.webp"
+    ],
+    "note": "Plain deep tufting, without crystal buttons."
+   },
+   {
+    "id": "charcoal",
+    "label": "Charcoal",
+    "name": "Charcoal",
+    "trim": "Dark feet",
+    "swatch": "#4A4D55",
+    "images": [
+     "images/gold-trim-coffee-table-charcoal-1.webp",
+     "images/gold-trim-coffee-table-charcoal-2.webp"
+    ]
+   }
+  ],
+  "features": [
+   [
+    "◆",
+    "Deep button tufting",
+    "Classic Chesterfield buttoning on all four sides, with crystal buttons on most colours."
+   ],
+   [
+    "▣",
+    "Glass top",
+    "A clear glass top edged in gold, so you can set down drinks and decor."
+   ],
+   [
+    "▬",
+    "Gold legs or dark feet",
+    "Angled gold legs on the taupe and stone tables, and low dark feet on the grey and charcoal."
+   ],
+   [
+    "≋",
+    "Soft velvet",
+    "A plush velvet finish that matches your sofa."
+   ]
+  ],
+  "sizeText": "",
+  "photoNote": "Message us for the price and size."
  }
 ];

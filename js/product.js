@@ -7,7 +7,7 @@
 
   function message(){
     return "Hi Sofa and Bed Hub, I'd like to order the " + (opt ? opt.waName : P.waName) + " in " + current.name +
-           " (" + current.trim.toLowerCase() + ") at £" + (opt ? opt.price : P.price) + ". Is it available?";
+           " (" + current.trim.toLowerCase() + ")" + ((opt ? opt.price : P.price) ? " at £" + (opt ? opt.price : P.price) + ". Is it available?" : ". Could you tell me the price and if it is available?");
   }
 
   function show(){
