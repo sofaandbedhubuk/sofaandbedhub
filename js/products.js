@@ -1747,7 +1747,6 @@ window.PRODUCTS = [
     "trim": "Gold legs",
     "swatch": "#A89A88",
     "images": [
-     "images/gold-trim-coffee-table-taupe-1.webp",
      "images/gold-trim-coffee-table-taupe-2.webp",
      "images/gold-trim-coffee-table-taupe-3.webp"
     ]
