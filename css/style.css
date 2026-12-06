@@ -183,7 +183,7 @@ nav a[aria-current="page"]{color:var(--ink);font-weight:600}
 .faq details[open] summary::after{content:"\2212"}
 .faq details p{margin:0;padding:0 20px 18px;color:var(--muted)}
 footer{padding:48px 0 96px;text-align:left;color:var(--muted);font-size:.92rem;border-top:1px solid var(--line)}
-.fcols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px}
+.fcols{display:grid;grid-template-columns:1.4fr 1fr 1.3fr 1.1fr;gap:32px}
 @media(max-width:760px){.fcols{grid-template-columns:1fr 1fr}.fcols>div:first-child{grid-column:1/-1}}
 .fbrand{font-family:Georgia,serif;font-size:1.3rem;font-weight:700;color:var(--ink)}
 .fbrand span{color:var(--gold)}
@@ -258,3 +258,24 @@ nav>a.ctl:hover,.ddb:hover,.dd.open .ddb{color:var(--ink);background:rgba(0,0,0,
 }
 html{scroll-padding-top:150px}
 @media(min-width:1021px){html{scroll-padding-top:90px}}
+
+/* ---- guides ---- */
+.ggrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.gcard{display:flex;flex-direction:column;gap:10px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px;text-decoration:none;transition:.18s}
+.gcard:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(0,0,0,.08)}
+.gcard h3{font-size:1.2rem}
+.gcard p{margin:0;color:var(--muted);font-size:.95rem;flex:1}
+.gcard span{color:var(--gold-dark);font-weight:600;font-size:.9rem}
+#guides .more{text-align:center;margin:28px 0 0}
+#guides .more a{color:var(--gold-dark);font-weight:600;text-decoration:none}
+.article{padding-top:12px;padding-bottom:56px}
+.article .byline{color:var(--muted);font-size:.88rem;margin:6px 0 18px}
+.article .lead{font-size:1.15rem;color:var(--ink)}
+.article h2{font-size:1.5rem;margin:34px 0 10px}
+.article p,.article li{font-size:1.04rem;line-height:1.75;color:#38353a}
+.article ul,.article ol{padding-left:22px;margin:10px 0 16px}
+.article li{margin-bottom:6px}
+.article a{color:var(--gold-dark);text-decoration:underline;text-underline-offset:3px}
+.callout{background:var(--frame);border:1px solid var(--line);border-radius:var(--radius);padding:28px;margin-top:40px;text-align:center}
+.callout h2{margin:0 0 6px;font-size:1.35rem}
+.callout .btn{margin-top:10px;color:#fff;text-decoration:none}
