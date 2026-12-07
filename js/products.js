@@ -1729,15 +1729,16 @@ window.PRODUCTS = [
   "name": "Gold Trim Chesterfield Coffee Table",
   "title": "Gold Trim Chesterfield Coffee Table",
   "kind": "Upholstered Coffee Table",
-  "price": 0,
-  "size": "",
+  "price": 220,
+  "size": "24 × 24 in",
+  "altTrim": false,
   "unit": "coffee table",
   "waName": "Gold trim Chesterfield coffee table",
-  "cardMeta": "Glass top · 4 colours",
+  "cardMeta": "24 × 24 in · Glass top · 4 colours",
   "coloursText": "4 colours",
-  "lead": "A deep-buttoned Chesterfield coffee table in soft velvet, with a glass top edged in gold. Shown with crystal buttons and gold legs or dark feet, depending on the colour.",
-  "meta": "Gold trim Chesterfield coffee table with a glass top and deep button tufting, in 4 colours. Message us for the price and order on WhatsApp.",
-  "coloursLead": "Each colour is shown as pictured. Tap a table to see it up close, or message us for the price, size and colour you’d like.",
+  "lead": "A deep-buttoned Chesterfield coffee table in soft velvet, with a glass top edged in gold. Shown with crystal buttons and gold legs or dark feet, depending on the colour. Measures 24 × 24 in.",
+  "meta": "Gold trim Chesterfield coffee table, 24 × 24 in, £220. Deep button velvet table with a glass top in 4 colours. Order on WhatsApp.",
+  "coloursLead": "Each colour is shown as pictured. Tap a table to see it up close, or message us if you’d like a different colour.",
   "detailsLead": "A tufted velvet coffee table that works as the centrepiece of your living room.",
   "colours": [
    {
@@ -1808,7 +1809,8 @@ window.PRODUCTS = [
     "A plush velvet finish that matches your sofa."
    ]
   ],
-  "sizeText": "",
-  "photoNote": "Message us for the price and size."
+  "sizeText": "The table measures <b>24 × 24 in</b> (about 61 × 61 cm).",
+  "sizeSvg": "<svg viewBox=\"0 0 380 300\" role=\"img\" aria-label=\"Square coffee table measuring 24 by 24 inches\">\n        <rect x=\"110\" y=\"60\" width=\"160\" height=\"160\" rx=\"16\" fill=\"#EBE7E4\" stroke=\"#B08D45\" stroke-width=\"3\"/>\n        <g font-family=\"system-ui,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1E1E22\">\n          <text x=\"190\" y=\"146\">24 × 24 in</text>\n          <text x=\"190\" y=\"250\" font-size=\"13\" fill=\"#6B6B72\">Square</text>\n        </g>\n      </svg>",
+  "photoNote": ""
  }
 ];
