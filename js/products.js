@@ -1812,5 +1812,565 @@ window.PRODUCTS = [
   "sizeText": "The table measures <b>24 × 24 in</b> (about 61 × 61 cm).",
   "sizeSvg": "<svg viewBox=\"0 0 380 300\" role=\"img\" aria-label=\"Square coffee table measuring 24 by 24 inches\">\n        <rect x=\"110\" y=\"60\" width=\"160\" height=\"160\" rx=\"16\" fill=\"#EBE7E4\" stroke=\"#B08D45\" stroke-width=\"3\"/>\n        <g font-family=\"system-ui,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1E1E22\">\n          <text x=\"190\" y=\"146\">24 × 24 in</text>\n          <text x=\"190\" y=\"250\" font-size=\"13\" fill=\"#6B6B72\">Square</text>\n        </g>\n      </svg>",
   "photoNote": ""
+ },
+ {
+  "id": "channel-wing-bed",
+  "file": "channel-wing-bed.html",
+  "name": "Channel Wing Bed",
+  "title": "Channel Wing Bed",
+  "kind": "Upholstered Bed",
+  "price": 320,
+  "size": "",
+  "unit": "bed with mattress",
+  "waName": "Channel Wing Bed",
+  "options": [
+   {
+    "id": "single",
+    "label": "3ft Single",
+    "price": 320,
+    "unit": "bed with mattress",
+    "waName": "Channel Wing Bed (3ft Single)"
+   },
+   {
+    "id": "small-double",
+    "label": "4ft Small Double",
+    "price": 360,
+    "unit": "bed with mattress",
+    "waName": "Channel Wing Bed (4ft Small Double)"
+   },
+   {
+    "id": "double",
+    "label": "4.6ft Double",
+    "price": 360,
+    "unit": "bed with mattress",
+    "waName": "Channel Wing Bed (4.6ft Double)"
+   },
+   {
+    "id": "king",
+    "label": "5ft King",
+    "price": 390,
+    "unit": "bed with mattress",
+    "waName": "Channel Wing Bed (5ft King)"
+   },
+   {
+    "id": "super-king",
+    "label": "6ft Super King",
+    "price": 460,
+    "unit": "bed with mattress",
+    "waName": "Channel Wing Bed (6ft Super King)"
+   }
+  ],
+  "altTrim": false,
+  "cardMeta": "5 sizes · 2 colours",
+  "coloursText": "Grey, Dark Grey",
+  "lead": "A tall velvet bed with vertical channel panels on the wing-back headboard and a matching channel footboard. Choose your size, from 3ft Single to 6ft Super King.",
+  "meta": "Channel wing bed with mattress, from £320 (3ft single) to £460 (6ft super king). Tall velvet headboard in grey and dark grey. Order on WhatsApp.",
+  "coloursLead": "Each colour is shown as pictured. Tap a bed to see it up close, then choose your size above.",
+  "detailsLead": "A tall wing-back headboard with vertical channels, finished in soft velvet.",
+  "colours": [
+   {
+    "id": "grey",
+    "label": "Grey",
+    "name": "Grey",
+    "trim": "Velvet",
+    "swatch": "#8A8A8D",
+    "images": [
+     "images/channel-wing-bed-grey.webp"
+    ]
+   },
+   {
+    "id": "dark-grey",
+    "label": "Dark Grey",
+    "name": "Dark Grey",
+    "trim": "Velvet",
+    "swatch": "#4D4D51",
+    "images": [
+     "images/channel-wing-bed-dark-grey-1.webp",
+     "images/channel-wing-bed-dark-grey-2.webp"
+    ],
+    "note": "The second photo shows the bed with a matching footstool. Ask us about the footstool."
+   }
+  ],
+  "features": [
+   [
+    "▥",
+    "Channel panels",
+    "Vertical channels on the tall wing-back headboard and the footboard."
+   ],
+   [
+    "≋",
+    "Soft velvet",
+    "A plush velvet finish in grey or dark grey."
+   ],
+   [
+    "▭",
+    "Mattress included",
+    "Priced with a mattress, so it is ready to sleep on."
+   ],
+   [
+    "◇",
+    "Five sizes",
+    "From 3ft Single to 6ft Super King, with the price shown for each size."
+   ]
+  ],
+  "sizeText": "",
+  "photoNote": ""
+ },
+ {
+  "id": "framed-channel-bed",
+  "file": "framed-channel-bed.html",
+  "name": "Framed Channel Bed",
+  "title": "Framed Channel Bed",
+  "kind": "Upholstered Bed",
+  "price": 360,
+  "size": "",
+  "unit": "bed with mattress",
+  "waName": "Framed Channel Bed",
+  "options": [
+   {
+    "id": "single",
+    "label": "3ft Single",
+    "price": 360,
+    "unit": "bed with mattress",
+    "waName": "Framed Channel Bed (3ft Single)"
+   },
+   {
+    "id": "small-double",
+    "label": "4ft Small Double",
+    "price": 400,
+    "unit": "bed with mattress",
+    "waName": "Framed Channel Bed (4ft Small Double)"
+   },
+   {
+    "id": "double",
+    "label": "4.6ft Double",
+    "price": 410,
+    "unit": "bed with mattress",
+    "waName": "Framed Channel Bed (4.6ft Double)"
+   },
+   {
+    "id": "king",
+    "label": "5ft King",
+    "price": 460,
+    "unit": "bed with mattress",
+    "waName": "Framed Channel Bed (5ft King)"
+   },
+   {
+    "id": "super-king",
+    "label": "6ft Super King",
+    "price": 530,
+    "unit": "bed with mattress",
+    "waName": "Framed Channel Bed (6ft Super King)"
+   }
+  ],
+  "altTrim": false,
+  "cardMeta": "5 sizes · Light Grey",
+  "coloursText": "Light Grey",
+  "lead": "A light grey velvet bed with vertical channels, set in a neat mitred frame on the headboard and footboard. Choose your size, from 3ft Single to 6ft Super King.",
+  "meta": "Framed channel bed with mattress, from £360 (3ft single) to £530 (6ft super king). Light grey velvet with a framed channel headboard. Order on WhatsApp.",
+  "coloursLead": "Shown in light grey. Tap a photo to see it up close, or message us if you would like a different colour.",
+  "detailsLead": "A tall framed headboard with vertical channels, finished in soft velvet.",
+  "colours": [
+   {
+    "id": "light-grey",
+    "label": "Light Grey",
+    "name": "Light Grey",
+    "trim": "Velvet",
+    "swatch": "#B9B9BB",
+    "images": [
+     "images/framed-channel-bed-light-grey-1.webp",
+     "images/framed-channel-bed-light-grey-2.webp"
+    ]
+   }
+  ],
+  "features": [
+   [
+    "▥",
+    "Framed channels",
+    "Vertical channels set inside a tidy mitred frame, on the headboard and footboard."
+   ],
+   [
+    "≋",
+    "Soft velvet",
+    "A smooth velvet finish in light grey."
+   ],
+   [
+    "▭",
+    "Mattress included",
+    "Priced with a mattress, so it is ready to sleep on."
+   ],
+   [
+    "◇",
+    "Five sizes",
+    "From 3ft Single to 6ft Super King, with the price shown for each size."
+   ]
+  ],
+  "sizeText": "",
+  "photoNote": ""
+ },
+ {
+  "id": "stud-trim-channel-bed",
+  "file": "stud-trim-channel-bed.html",
+  "name": "Stud Trim Channel Bed",
+  "title": "Stud Trim Channel Bed",
+  "kind": "Upholstered Bed",
+  "price": 360,
+  "size": "",
+  "unit": "bed with mattress",
+  "waName": "Stud Trim Channel Bed",
+  "options": [
+   {
+    "id": "single",
+    "label": "3ft Single",
+    "price": 360,
+    "unit": "bed with mattress",
+    "waName": "Stud Trim Channel Bed (3ft Single)"
+   },
+   {
+    "id": "small-double",
+    "label": "4ft Small Double",
+    "price": 400,
+    "unit": "bed with mattress",
+    "waName": "Stud Trim Channel Bed (4ft Small Double)"
+   },
+   {
+    "id": "double",
+    "label": "4.6ft Double",
+    "price": 410,
+    "unit": "bed with mattress",
+    "waName": "Stud Trim Channel Bed (4.6ft Double)"
+   },
+   {
+    "id": "king",
+    "label": "5ft King",
+    "price": 460,
+    "unit": "bed with mattress",
+    "waName": "Stud Trim Channel Bed (5ft King)"
+   },
+   {
+    "id": "super-king",
+    "label": "6ft Super King",
+    "price": 530,
+    "unit": "bed with mattress",
+    "waName": "Stud Trim Channel Bed (6ft Super King)"
+   }
+  ],
+  "altTrim": false,
+  "cardMeta": "5 sizes · Cream",
+  "coloursText": "Cream",
+  "lead": "A cream velvet bed with vertical channels and a studded trim around the headboard and footboard. Choose your size, from 3ft Single to 6ft Super King.",
+  "meta": "Stud trim channel bed with mattress, from £360 (3ft single) to £530 (6ft super king). Cream velvet with a studded frame. Order on WhatsApp.",
+  "coloursLead": "Shown in cream. Tap the photo to see it up close, or message us if you would like a different colour.",
+  "detailsLead": "Vertical channels and a studded trim, finished in soft cream velvet.",
+  "colours": [
+   {
+    "id": "cream",
+    "label": "Cream",
+    "name": "Cream",
+    "trim": "Velvet",
+    "swatch": "#E3DAC8",
+    "images": [
+     "images/stud-trim-channel-bed-cream.webp"
+    ]
+   }
+  ],
+  "features": [
+   [
+    "▥",
+    "Channel panels",
+    "Vertical channels on a tall headboard and matching footboard."
+   ],
+   [
+    "◆",
+    "Studded trim",
+    "A row of metal studs along the frame for a tailored finish."
+   ],
+   [
+    "▭",
+    "Mattress included",
+    "Priced with a mattress, so it is ready to sleep on."
+   ],
+   [
+    "◇",
+    "Five sizes",
+    "From 3ft Single to 6ft Super King, with the price shown for each size."
+   ]
+  ],
+  "sizeText": "",
+  "photoNote": ""
+ },
+ {
+  "id": "drawer-channel-bed",
+  "file": "drawer-channel-bed.html",
+  "name": "Drawer Channel Bed",
+  "title": "Drawer Channel Bed",
+  "kind": "Upholstered Bed",
+  "price": 399,
+  "size": "",
+  "unit": "bed with mattress",
+  "waName": "Drawer Channel Bed",
+  "options": [
+   {
+    "id": "single",
+    "label": "3ft Single",
+    "price": 399,
+    "unit": "bed with mattress",
+    "waName": "Drawer Channel Bed (3ft Single)"
+   },
+   {
+    "id": "small-double",
+    "label": "4ft Small Double",
+    "price": 430,
+    "unit": "bed with mattress",
+    "waName": "Drawer Channel Bed (4ft Small Double)"
+   },
+   {
+    "id": "double",
+    "label": "4.6ft Double",
+    "price": 440,
+    "unit": "bed with mattress",
+    "waName": "Drawer Channel Bed (4.6ft Double)"
+   },
+   {
+    "id": "king",
+    "label": "5ft King",
+    "price": 480,
+    "unit": "bed with mattress",
+    "waName": "Drawer Channel Bed (5ft King)"
+   },
+   {
+    "id": "super-king",
+    "label": "6ft Super King",
+    "price": 550,
+    "unit": "bed with mattress",
+    "waName": "Drawer Channel Bed (6ft Super King)"
+   }
+  ],
+  "altTrim": false,
+  "cardMeta": "5 sizes · Beige",
+  "coloursText": "Beige",
+  "lead": "A beige velvet bed with a framed channel headboard and footboard, shown with storage drawers on the side. Choose your size, from 3ft Single to 6ft Super King.",
+  "meta": "Drawer channel bed with mattress, from £399 (3ft single) to £550 (6ft super king). Beige velvet with a framed channel headboard. Order on WhatsApp.",
+  "coloursLead": "Shown in beige. Tap the photo to see it up close, or message us if you would like a different colour.",
+  "detailsLead": "A framed channel headboard and footboard, finished in soft beige velvet.",
+  "colours": [
+   {
+    "id": "beige",
+    "label": "Beige",
+    "name": "Beige",
+    "trim": "Velvet",
+    "swatch": "#CDBBA0",
+    "images": [
+     "images/drawer-channel-bed-beige.webp"
+    ],
+    "note": "Shown with two storage drawers on the side. Ask us about the drawers."
+   }
+  ],
+  "features": [
+   [
+    "▥",
+    "Framed channels",
+    "Vertical channels in a mitred frame on the headboard and footboard."
+   ],
+   [
+    "▤",
+    "Side drawers",
+    "Shown with two drawers in the side of the base. Ask us about storage."
+   ],
+   [
+    "▭",
+    "Mattress included",
+    "Priced with a mattress, so it is ready to sleep on."
+   ],
+   [
+    "◇",
+    "Five sizes",
+    "From 3ft Single to 6ft Super King, with the price shown for each size."
+   ]
+  ],
+  "sizeText": "",
+  "photoNote": ""
+ },
+ {
+  "id": "buttoned-wing-bed",
+  "file": "buttoned-wing-bed.html",
+  "name": "Buttoned Wing Bed",
+  "title": "Buttoned Wing Bed",
+  "kind": "Upholstered Bed",
+  "price": 380,
+  "size": "",
+  "unit": "bed",
+  "waName": "Buttoned Wing Bed",
+  "options": [
+   {
+    "id": "single",
+    "label": "3ft Single",
+    "price": 380,
+    "unit": "bed",
+    "waName": "Buttoned Wing Bed (3ft Single)"
+   },
+   {
+    "id": "small-double",
+    "label": "4ft Small Double",
+    "price": 450,
+    "unit": "bed",
+    "waName": "Buttoned Wing Bed (4ft Small Double)"
+   },
+   {
+    "id": "double",
+    "label": "4.6ft Double",
+    "price": 460,
+    "unit": "bed",
+    "waName": "Buttoned Wing Bed (4.6ft Double)"
+   },
+   {
+    "id": "king",
+    "label": "5ft King",
+    "price": 500,
+    "unit": "bed",
+    "waName": "Buttoned Wing Bed (5ft King)"
+   },
+   {
+    "id": "super-king",
+    "label": "6ft Super King",
+    "price": 560,
+    "unit": "bed",
+    "waName": "Buttoned Wing Bed (6ft Super King)"
+   }
+  ],
+  "altTrim": false,
+  "cardMeta": "5 sizes · Stone",
+  "coloursText": "Stone",
+  "lead": "A stone velvet bed with a tall wing-back headboard and a fully buttoned frame, finished with stud edging on the wings. Choose your size, from 3ft Single to 6ft Super King.",
+  "meta": "Buttoned wing bed, from £380 (3ft single) to £560 (6ft super king). Tall diamond-buttoned wing headboard in stone velvet. Order on WhatsApp.",
+  "coloursLead": "Shown in stone. Tap the photo to see it up close, or message us if you would like a different colour.",
+  "detailsLead": "Deep button tufting on a tall wing-back headboard and frame, finished in soft velvet.",
+  "colours": [
+   {
+    "id": "stone",
+    "label": "Stone",
+    "name": "Stone",
+    "trim": "Velvet",
+    "swatch": "#C9C1B5",
+    "images": [
+     "images/buttoned-wing-bed-stone.webp"
+    ]
+   }
+  ],
+  "features": [
+   [
+    "◆",
+    "Deep button tufting",
+    "A tall headboard and a buttoned frame all the way round."
+   ],
+   [
+    "◇",
+    "Wing sides",
+    "Wing-back sides with stud edging for a finished look."
+   ],
+   [
+    "≋",
+    "Soft velvet",
+    "A plush velvet finish in stone."
+   ],
+   [
+    "◇",
+    "Five sizes",
+    "From 3ft Single to 6ft Super King, with the price shown for each size."
+   ]
+  ],
+  "sizeText": "",
+  "photoNote": ""
+ },
+ {
+  "id": "deep-buttoned-bed",
+  "file": "deep-buttoned-bed.html",
+  "name": "Deep Buttoned Bed",
+  "title": "Deep Buttoned Bed",
+  "kind": "Upholstered Bed",
+  "price": 460,
+  "size": "",
+  "unit": "bed with mattress",
+  "waName": "Deep Buttoned Bed",
+  "options": [
+   {
+    "id": "single",
+    "label": "3ft Single",
+    "price": 460,
+    "unit": "bed with mattress",
+    "waName": "Deep Buttoned Bed (3ft Single)"
+   },
+   {
+    "id": "small-double",
+    "label": "4ft Small Double",
+    "price": 500,
+    "unit": "bed with mattress",
+    "waName": "Deep Buttoned Bed (4ft Small Double)"
+   },
+   {
+    "id": "double",
+    "label": "4.6ft Double",
+    "price": 500,
+    "unit": "bed with mattress",
+    "waName": "Deep Buttoned Bed (4.6ft Double)"
+   },
+   {
+    "id": "king",
+    "label": "5ft King",
+    "price": 550,
+    "unit": "bed with mattress",
+    "waName": "Deep Buttoned Bed (5ft King)"
+   },
+   {
+    "id": "super-king",
+    "label": "6ft Super King",
+    "price": 620,
+    "unit": "bed with mattress",
+    "waName": "Deep Buttoned Bed (6ft Super King)"
+   }
+  ],
+  "altTrim": false,
+  "cardMeta": "5 sizes · Grey",
+  "coloursText": "Grey",
+  "lead": "A grey fabric bed with a tall scroll-top headboard, deep button tufting and a fully buttoned frame. Choose your size, from 3ft Single to 6ft Super King.",
+  "meta": "Deep buttoned bed with mattress, from £460 (3ft single) to £620 (6ft super king). Grey fabric with a tall buttoned headboard. Order on WhatsApp.",
+  "coloursLead": "Shown in grey. Tap the photo to see it up close, or message us if you would like a different colour.",
+  "detailsLead": "Deep button tufting on a tall scroll-top headboard and frame, in soft grey fabric.",
+  "colours": [
+   {
+    "id": "grey",
+    "label": "Grey",
+    "name": "Grey",
+    "trim": "Fabric",
+    "swatch": "#8E9092",
+    "images": [
+     "images/deep-buttoned-bed-grey.webp"
+    ]
+   }
+  ],
+  "features": [
+   [
+    "◆",
+    "Deep button tufting",
+    "Buttoning over the tall headboard and all around the frame."
+   ],
+   [
+    "◇",
+    "Scroll top",
+    "A rolled top edge on the headboard for a classic Chesterfield look."
+   ],
+   [
+    "▭",
+    "Mattress included",
+    "Priced with a mattress, so it is ready to sleep on."
+   ],
+   [
+    "◇",
+    "Five sizes",
+    "From 3ft Single to 6ft Super King, with the price shown for each size."
+   ]
+  ],
+  "sizeText": "",
+  "photoNote": ""
  }
 ];

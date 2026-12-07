@@ -282,3 +282,15 @@ html{scroll-padding-top:150px}
 .ddp a.gl{padding:11px 12px}
 .ddp a.gl b{font-weight:500}
 @media(min-width:1021px){.dd:last-of-type .ddp,.dd:nth-last-of-type(1) .ddp{left:auto;right:0}}
+
+/* ---- bed size/price table ---- */
+.sr{position:absolute;left:-9999px}
+.ptable{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.ptable th,.ptable td{padding:14px 20px;text-align:left;border-bottom:1px solid var(--line)}
+.ptable thead th{background:var(--frame);font-size:.82rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.ptable tbody th{font-weight:600}
+.ptable td{font-weight:700;color:var(--gold-dark);text-align:right}
+.ptable thead th:last-child{text-align:right}
+.ptable tr:last-child th,.ptable tr:last-child td{border-bottom:0}
+.tnote{color:var(--muted);font-size:.92rem;margin:14px 2px 0}
+@media(max-width:1200px){.srch input{width:160px}nav>a.ctl,.ddb{padding:10px 9px}}
